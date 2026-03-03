@@ -10,7 +10,7 @@ const app = express();
 
 app.use(express.json());
 app.use(cors({
-    origin: "https://canaries.webflow.io"
+    origin: "https://www.thecanariesinthecoalmine.com"
 }));
 
 const MAILCHIMP_API_KEY = process.env.MAILCHIMP_API_KEY;
